@@ -1,0 +1,10 @@
+[project]
+name = "shopify-order-bridge"
+version = "0.4.0"
+description = "Community Shopify Admin webhook verifier and order-line normalizer for independent e-commerce teams."
+requires-python = ">=3.11"
+authors = [{ email = "samira@retail-sdk.example" }]
+dependencies = []
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
